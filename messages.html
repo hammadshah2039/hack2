@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messages — HelpHub AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</a>
+    <div class="nav-links">
+      <a href="index.html">Dashboard</a>
+      <a href="explore.html">Explore</a>
+      <a href="messages.html" class="active">Messages</a>
+      <a href="profile.html">Profile</a>
+      <a href="onboarding.html" class="btn nav-btn">Join the platform</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Dashboard</a><a href="explore.html">Explore</a>
+    <a href="messages.html" class="active">Messages</a><a href="profile.html">Profile</a>
+  </div>
+
+  <!-- HERO BANNER -->
+  <div class="hero-banner reveal" style="margin:2rem 2rem 1.25rem;">
+    <div class="hero-eyebrow">Interaction / Messaging</div>
+    <h1>Keep support moving through direct communication.</h1>
+    <p>Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+  </div>
+
+  <div class="two-col">
+
+    <!-- CONVERSATION STREAM -->
+    <div class="card reveal">
+      <div class="card-eyebrow">Conversation Stream</div>
+      <h2>Recent messages</h2>
+      <div id="msg-stream" style="display:flex;flex-direction:column;gap:.75rem;margin-top:.5rem;">
+        <div class="message-item">
+          <div>
+            <div class="message-from">Ayesha Khan → Sara Noor</div>
+            <div class="message-preview">I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</div>
+          </div>
+          <div class="message-time">09:45<br>AM</div>
+        </div>
+        <div class="message-item">
+          <div>
+            <div class="message-from">Hassan Ali → Ayesha Khan</div>
+            <div class="message-preview">Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</div>
+          </div>
+          <div class="message-time">11:10<br>AM</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEND MESSAGE -->
+    <div class="card reveal">
+      <div class="card-eyebrow">Send Message</div>
+      <h2>Start a conversation</h2>
+      <div class="form-group" style="margin-top:.5rem;">
+        <label for="msg-to">To</label>
+        <select id="msg-to">
+          <option>Ayesha Khan</option>
+          <option>Sara Noor</option>
+          <option>Hassan Ali</option>
+          <option>Omar Farooq</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="msg-body">Message</label>
+        <textarea id="msg-body" rows="5" placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+      </div>
+      <button id="send-msg-btn" class="btn btn-primary btn-full">Send</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</div><p>A community-powered support network.</p><div class="social-links" style="margin-top:1rem;"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a></div></div>
+      <div class="footer-col"><h5>Platform</h5><a href="explore.html">Explore Feed</a><a href="leaderboard.html">Leaderboard</a><a href="messages.html">Messages</a></div>
+      <div class="footer-col"><h5>Account</h5><a href="profile.html">My Profile</a><a href="#">Settings</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="#">About</a><a href="#">Privacy</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 HelpHub AI.</span></div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

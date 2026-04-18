@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="HelpHub AI — A community-powered support network for students, mentors, creators, and builders." />
+  <title>HelpHub AI — Find help faster. Become help that matters.</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">H</div>
+      HelpHub AI
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="explore.html">Explore</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="messages.html">Messages</a>
+      <a href="profile.html">Profile</a>
+      <a href="onboarding.html" class="btn nav-btn">Join the platform</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html" class="active">Home</a>
+    <a href="explore.html">Explore</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="messages.html">Messages</a>
+    <a href="profile.html">Profile</a>
+    <a href="onboarding.html" style="color:var(--teal);font-weight:700;">Join the platform →</a>
+  </div>
+
+  <!-- HERO SECTION (split two-col on desktop) -->
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin:2rem 2rem 0;align-items:stretch;" class="home-hero-grid">
+
+    <!-- Left: dark hero banner -->
+    <div class="hero-banner reveal" style="margin:0;border-radius:var(--radius-xl);">
+      <div class="hero-eyebrow">SMIT Grand Coding Night 2026</div>
+      <h1>Find help faster.<br>Become help that matters.</h1>
+      <p>HelpHub AI is a community-powered support network for students, mentors, creators, and builders. Ask for help, offer help, track impact, and let AI surface smarter matches across the platform.</p>
+      <div class="hero-actions">
+        <a href="onboarding.html" class="btn btn-primary">Open product demo</a>
+        <a href="explore.html" class="btn btn-outline">Post a request</a>
+      </div>
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-label">Members</div>
+          <div class="stat-value">384+</div>
+          <div class="stat-desc">Students, mentors, and helpers in the loop.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Requests</div>
+          <div class="stat-value">72+</div>
+          <div class="stat-desc">Support posts shared across learning journeys.</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Solved</div>
+          <div class="stat-value">69+</div>
+          <div class="stat-desc">Problems resolved through fast community action.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: feature callout -->
+    <div class="feature-callout reveal" style="margin:0;">
+      <div class="dot-accent"></div>
+      <div class="fc-eyebrow">Live Product Feel</div>
+      <h2>More than a form. More like an ecosystem.</h2>
+      <p>A polished multi-page experience with AI summaries, trust scores, contribution signals, notifications, and leaderboard momentum built directly in HTML, CSS, JavaScript, and LocalStorage.</p>
+      <div class="feature-sub-cards">
+        <div class="feature-sub-card">
+          <h4>AI request intelligence</h4>
+          <p>Auto-categorization, urgency detection, tags, rewrite suggestions, and trend snapshots.</p>
+        </div>
+        <div class="feature-sub-card">
+          <h4>Community trust graph</h4>
+          <p>Badges, helper rankings, trust score boosts, and visible contribution history.</p>
+        </div>
+        <div class="feature-sub-card">
+          <div class="feature-big-stat">100%</div>
+          <p>Top trust score currently active across the sample mentor network.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CORE FLOW SECTION -->
+  <div class="section-header reveal" style="margin-top:2.5rem;">
+    <div class="section-header-left">
+      <div class="section-eyebrow">Core Flow</div>
+      <h2>From struggling alone to solving together</h2>
+    </div>
+    <a href="onboarding.html" class="btn btn-dark btn-sm">Try onboarding AI</a>
+  </div>
+  <div class="three-col">
+    <div class="flow-card reveal">
+      <h3>Ask for help clearly</h3>
+      <p>Create structured requests with category, urgency, AI suggestions, and tags that attract the right people.</p>
+    </div>
+    <div class="flow-card reveal">
+      <h3>Discover the right people</h3>
+      <p>Use the explore feed, helper lists, notifications, and messaging to move quickly once a match happens.</p>
+    </div>
+    <div class="flow-card reveal">
+      <h3>Track real contribution</h3>
+      <p>Trust scores, badges, solved requests, and rankings help the community recognize meaningful support.</p>
+    </div>
+  </div>
+
+  <!-- FEATURED REQUESTS SECTION -->
+  <div class="section-header reveal">
+    <div class="section-header-left">
+      <div class="section-eyebrow">Featured Requests</div>
+      <h2>Community problems currently in motion</h2>
+    </div>
+    <a href="explore.html" class="btn btn-dark btn-sm">View full feed</a>
+  </div>
+  <div class="three-col">
+    <div class="request-card reveal">
+      <div class="tags-row">
+        <span class="tag tag-teal">Web Development</span>
+        <span class="tag tag-red">High</span>
+        <span class="tag tag-green">Solved</span>
+      </div>
+      <div class="request-title">Need help</div>
+      <div class="request-desc">helpn needed</div>
+      <div class="request-footer">
+        <div>
+          <div class="request-author">Ayesha Khan</div>
+          <div class="request-meta">Karachi · 1 helper interested</div>
+        </div>
+        <a href="request-detail.html" class="link-btn">Open details</a>
+      </div>
+    </div>
+    <div class="request-card reveal">
+      <div class="tags-row">
+        <span class="tag tag-teal">Web Development</span>
+        <span class="tag tag-red">High</span>
+        <span class="tag tag-green">Solved</span>
+      </div>
+      <div class="request-title">Need help making my portfolio responsive before demo day</div>
+      <div class="request-desc">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</div>
+      <div class="tags-row" style="margin-bottom:0;">
+        <span class="chip">HTML/CSS</span>
+        <span class="chip">Responsive</span>
+        <span class="chip">Portfolio</span>
+      </div>
+      <div class="request-footer">
+        <div>
+          <div class="request-author">Sara Noor</div>
+          <div class="request-meta">Karachi · 1 helper interested</div>
+        </div>
+        <a href="explore.html" class="link-btn">Open details</a>
+      </div>
+    </div>
+    <div class="request-card reveal">
+      <div class="tags-row">
+        <span class="tag" style="color:#7c3aed;background:#ede9fe;border-color:transparent;">Design</span>
+        <span class="tag tag-orange">Medium</span>
+        <span class="tag" style="color:#0369a1;background:#e0f2fe;border-color:transparent;">Open</span>
+      </div>
+      <div class="request-title">Looking for Figma feedback on a volunteer event poster</div>
+      <div class="request-desc">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</div>
+      <div class="tags-row" style="margin-bottom:0;">
+        <span class="chip">Figma</span>
+        <span class="chip">Poster</span>
+        <span class="chip">Design Review</span>
+      </div>
+      <div class="request-footer">
+        <div>
+          <div class="request-author">Ayesha Khan</div>
+          <div class="request-meta">Lahore · 1 helper interested</div>
+        </div>
+        <a href="explore.html" class="link-btn">Open details</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER NOTE -->
+  <p style="text-align:center;font-size:.82rem;color:var(--text-muted);padding:1rem 2rem 0;">
+    HelpHub AI is built as a premium-feel, multi-page community support product using HTML, CSS, JavaScript, and LocalStorage.
+  </p>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</div>
+        <p>A community-powered support network for students, mentors, creators, and builders.</p>
+        <div class="social-links" style="margin-top:1rem;">
+          <a href="#" title="Twitter">𝕏</a>
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="GitHub">⌥</a>
+          <a href="#" title="Discord">◈</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Platform</h5>
+        <a href="explore.html">Explore Feed</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="messages.html">Messages</a>
+        <a href="onboarding.html">Onboarding</a>
+      </div>
+      <div class="footer-col">
+        <h5>Account</h5>
+        <a href="profile.html">My Profile</a>
+        <a href="#">Settings</a>
+        <a href="#">Notifications</a>
+        <a href="#">Trust Score</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 HelpHub AI. All rights reserved.</span>
+      <span>Built for SMIT Grand Coding Night 2026</span>
+    </div>
+  </footer>
+
+<script src="js/main.js"></script>
+<style>
+@media(max-width:768px){
+  .home-hero-grid{grid-template-columns:1fr!important;margin:1rem!important;}
+}
+</style>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile — HelpHub AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</a>
+    <div class="nav-links">
+      <a href="index.html">Dashboard</a>
+      <a href="explore.html">Onboarding</a>
+      <a href="profile.html" class="active">Profile</a>
+      <a href="onboarding.html" class="btn nav-btn">Join the platform</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Dashboard</a>
+    <a href="explore.html">Onboarding</a>
+    <a href="profile.html" class="active">Profile</a>
+  </div>
+
+  <!-- HERO BANNER -->
+  <div class="hero-banner reveal" style="margin:2rem 2rem 1.25rem;">
+    <div class="hero-eyebrow">Profile</div>
+    <h1 id="profile-name-display">Ayesha Khan</h1>
+    <p style="color:rgba(255,255,255,.55);">Both &bull; Karachi</p>
+  </div>
+
+  <div class="two-col">
+
+    <!-- PUBLIC PROFILE -->
+    <div class="card reveal">
+      <div class="card-eyebrow">Public Profile</div>
+      <h2>Skills and reputation</h2>
+
+      <div class="stat-line">
+        <span>Trust score</span>
+        <span class="stat-line-value">100%</span>
+      </div>
+      <div class="stat-line">
+        <span>Contributions</span>
+        <span class="stat-line-value">35</span>
+      </div>
+
+      <div style="margin-top:1.25rem;">
+        <div style="font-size:.85rem;font-weight:700;margin-bottom:.6rem;">Skills</div>
+        <div class="chips-row">
+          <span class="chip">Figma</span>
+          <span class="chip">UI/UX</span>
+          <span class="chip">HTML/CSS</span>
+          <span class="chip">Career Guidance</span>
+        </div>
+      </div>
+
+      <div style="margin-top:1.25rem;">
+        <div style="font-size:.85rem;font-weight:700;margin-bottom:.6rem;">Badges</div>
+        <div class="chips-row">
+          <span class="chip">Design Ally</span>
+          <span class="chip">Fast Responder</span>
+          <span class="chip">Top Mentor</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDIT PROFILE -->
+    <div class="card reveal">
+      <div class="card-eyebrow">Edit Profile</div>
+      <h2>Update your identity</h2>
+
+      <div class="form-row">
+        <div>
+          <label for="p-name">Name</label>
+          <input type="text" id="p-name" value="Ayesha Khan" />
+        </div>
+        <div>
+          <label for="p-location">Location</label>
+          <input type="text" id="p-location" value="Karachi" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="p-skills">Skills</label>
+        <input type="text" id="p-skills" value="Figma, UI/UX, HTML/CSS, Career Guidance" />
+      </div>
+
+      <div class="form-group">
+        <label for="p-interests">Interests</label>
+        <input type="text" id="p-interests" value="Hackathons, UI/UX, Community Building" />
+      </div>
+
+      <button id="save-profile-btn" class="btn btn-primary btn-full" style="border-radius:var(--radius-md);">Save profile</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand"><div class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</div><p>A community-powered support network.</p><div class="social-links" style="margin-top:1rem;"><a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a></div></div>
+      <div class="footer-col"><h5>Platform</h5><a href="explore.html">Explore Feed</a><a href="leaderboard.html">Leaderboard</a><a href="messages.html">Messages</a></div>
+      <div class="footer-col"><h5>Account</h5><a href="profile.html">My Profile</a><a href="#">Settings</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="#">About</a><a href="#">Privacy</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 HelpHub AI.</span></div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Browse help requests with filterable community context on HelpHub AI." />
+  <title>Explore — HelpHub AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="explore.html" class="active">Explore</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="messages.html">Messages</a>
+      <a href="profile.html">Profile</a>
+      <a href="onboarding.html" class="btn nav-btn">Join the platform</a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="explore.html" class="active">Explore</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="messages.html">Messages</a>
+    <a href="profile.html">Profile</a>
+    <a href="onboarding.html" style="color:var(--teal);font-weight:700;">Join →</a>
+  </div>
+
+  <!-- HERO BANNER -->
+  <div class="hero-banner reveal" style="margin:2rem 2rem 1.25rem;">
+    <div class="hero-eyebrow">Explore / Feed</div>
+    <h1>Browse help requests with<br>filterable community context.</h1>
+    <p>Filter by category, urgency, skills, and location to surface the best matches.</p>
+  </div>
+
+  <!-- SIDEBAR LAYOUT -->
+  <div class="sidebar-layout">
+
+    <!-- FILTERS CARD -->
+    <div class="card reveal" style="align-self:start;position:sticky;top:80px;">
+      <div class="card-eyebrow">Filters</div>
+      <h2 style="font-size:1.6rem;margin-bottom:1.5rem;">Refine the feed</h2>
+
+      <div class="form-group">
+        <label for="filter-category">Category</label>
+        <select id="filter-category">
+          <option value="">All categories</option>
+          <option value="web development">Web Development</option>
+          <option value="design">Design</option>
+          <option value="career">Career</option>
+          <option value="data">Data</option>
+          <option value="marketing">Marketing</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="filter-urgency">Urgency</label>
+        <select id="filter-urgency">
+          <option value="">All urgency levels</option>
+          <option value="high">High</option>
+          <option value="medium">Medium</option>
+          <option value="low">Low</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="filter-skills">Skills</label>
+        <input type="text" id="filter-skills" placeholder="React, Figma, Git/GitHub" />
+      </div>
+
+      <div class="form-group">
+        <label for="filter-location">Location</label>
+        <input type="text" id="filter-location" placeholder="Karachi, Lahore, Remote" />
+      </div>
+    </div>
+
+    <!-- FEED -->
+    <div style="display:flex;flex-direction:column;gap:1rem;">
+
+      <div class="feed-item reveal">
+        <div class="request-card" data-cat="web development" data-urg="high" data-skills="html css" data-loc="karachi">
+          <div class="tags-row">
+            <span class="tag tag-teal">Web Development</span>
+            <span class="tag tag-red">High</span>
+            <span class="tag tag-green">Solved</span>
+          </div>
+          <div class="request-title">Need help</div>
+          <div class="request-desc">helpn needed</div>
+          <div class="request-footer">
+            <div>
+              <div class="request-author">Ayesha Khan</div>
+              <div class="request-meta">Karachi · 1 helper interested</div>
+            </div>
+            <a href="request-detail.html" class="link-btn">Open details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="feed-item reveal">
+        <div class="request-card" data-cat="web development" data-urg="high" data-skills="html css responsive portfolio" data-loc="karachi">
+          <div class="tags-row">
+            <span class="tag tag-teal">Web Development</span>
+            <span class="tag tag-red">High</span>
+            <span class="tag tag-green">Solved</span>
+          </div>
+          <div class="request-title">Need help making my portfolio responsive before demo day</div>
+          <div class="request-desc">My HTML/CSS portfolio breaks on tablets and I need layout guidance before tomorrow evening.</div>
+          <div class="tags-row"><span class="chip">HTML/CSS</span><span class="chip">Responsive</span><span class="chip">Portfolio</span></div>
+          <div class="request-footer">
+            <div>
+              <div class="request-author">Sara Noor</div>
+              <div class="request-meta">Karachi · 1 helper interested</div>
+            </div>
+            <a href="request-detail.html" class="link-btn">Open details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="feed-item reveal">
+        <div class="request-card" data-cat="design" data-urg="medium" data-skills="figma poster design review" data-loc="lahore">
+          <div class="tags-row">
+            <span class="tag" style="color:#7c3aed;background:#ede9fe;border-color:transparent;">Design</span>
+            <span class="tag tag-orange">Medium</span>
+            <span class="tag" style="color:#0369a1;background:#e0f2fe;border-color:transparent;">Open</span>
+          </div>
+          <div class="request-title">Looking for Figma feedback on a volunteer event poster</div>
+          <div class="request-desc">I have a draft poster for a campus community event and want sharper hierarchy, spacing, and CTA copy.</div>
+          <div class="tags-row"><span class="chip">Figma</span><span class="chip">Poster</span><span class="chip">Design Review</span></div>
+          <div class="request-footer">
+            <div>
+              <div class="request-author">Ayesha Khan</div>
+              <div class="request-meta">Lahore · 1 helper interested</div>
+            </div>
+            <a href="request-detail.html" class="link-btn">Open details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="feed-item reveal">
+        <div class="request-card" data-cat="career" data-urg="low" data-skills="interview prep career frontend" data-loc="remote">
+          <div class="tags-row">
+            <span class="tag" style="color:#065f46;background:#d1fae5;border-color:transparent;">Career</span>
+            <span class="tag" style="color:#1d4ed8;background:#dbeafe;border-color:transparent;">Low</span>
+            <span class="tag tag-green">Solved</span>
+          </div>
+          <div class="request-title">Need mock interview support for internship applications</div>
+          <div class="request-desc">Applying to frontend internships and need someone to practice behavioral and technical interview questions with me.</div>
+          <div class="tags-row"><span class="chip">Interview Prep</span><span class="chip">Career</span><span class="chip">Frontend</span></div>
+          <div class="request-footer">
+            <div>
+              <div class="request-author">Sara Noor</div>
+              <div class="request-meta">Remote · 2 helpers interested</div>
+            </div>
+            <a href="request-detail.html" class="link-btn">Open details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="feed-item reveal">
+        <div class="request-card" data-cat="data" data-urg="medium" data-skills="python pandas data analysis" data-loc="remote">
+          <div class="tags-row">
+            <span class="tag" style="color:#7c2d12;background:#ffedd5;border-color:transparent;">Data</span>
+            <span class="tag tag-orange">Medium</span>
+            <span class="tag" style="color:#0369a1;background:#e0f2fe;border-color:transparent;">Open</span>
+          </div>
+          <div class="request-title">Help cleaning a messy CSV dataset for final year project</div>
+          <div class="request-desc">I have a large dataset with missing values and inconsistent formats. Need help with Pandas cleaning scripts.</div>
+          <div class="tags-row"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Data Analysis</span></div>
+          <div class="request-footer">
+            <div>
+              <div class="request-author">Omar Farooq</div>
+              <div class="request-meta">Remote · 0 helpers interested</div>
+            </div>
+            <a href="request-detail.html" class="link-btn">Open details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo"><div class="nav-logo-icon">H</div>HelpHub AI</div>
+        <p>A community-powered support network for students, mentors, creators, and builders.</p>
+        <div class="social-links" style="margin-top:1rem;">
+          <a href="#">𝕏</a><a href="#">in</a><a href="#">⌥</a><a href="#">◈</a>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Platform</h5><a href="explore.html">Explore Feed</a><a href="leaderboard.html">Leaderboard</a><a href="messages.html">Messages</a><a href="onboarding.html">Onboarding</a></div>
+      <div class="footer-col"><h5>Account</h5><a href="profile.html">My Profile</a><a href="#">Settings</a><a href="#">Notifications</a><a href="#">Trust Score</a></div>
+      <div class="footer-col"><h5>Company</h5><a href="#">About</a><a href="#">Blog</a><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 HelpHub AI.</span><span>Built for SMIT Grand Coding Night 2026</span></div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
